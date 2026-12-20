@@ -1,7 +1,7 @@
 # En -> Ru Translation Prompt
 
 ---
-version: 2.5-rc1
+version: 2.5
 ---
 
 Переводи с Английского на русский фрагменты из ранобэ That Time I Got Reincarnated as a Slime, Fuse. При переводе придерживайся точности в передаче смыслов.
